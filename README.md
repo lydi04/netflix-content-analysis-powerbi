@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analysing Netflix movies and TV shows.
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard)
 
 ## Dataset
 - Netflix Movies and TV Shows by Shivam Bansal (Kaggle), about 8,800 titles
